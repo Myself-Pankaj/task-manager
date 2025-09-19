@@ -1,0 +1,29 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@nest-app/analytics": ["analytics/src/index.ts"],
+      "@nest-app/auth": ["auth/src/index.ts"],
+      "@nest-app/data-access": ["data-access/src/index.ts"],
+      "@nest-app/libs": ["libs/libs/src/index.ts"],
+      "@nest-app/models": ["models/src/index.ts"],
+      "@nest-app/tasks": ["tasks/src/index.ts"],
+      "@nest-app/users": ["users/src/index.ts"],
+      "@nest-app/utils": ["utils/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
